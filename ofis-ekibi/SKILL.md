@@ -5,11 +5,13 @@ description: Kreatif üretimi ve reklam kampanyası revizelerini bir ekip olarak
 
 # Ofis ekibi
 
+Kullanıcı bu skill’i doğrudan Codex sohbetinde çağırır. Kısa görevi olduğu gibi al. Rolleri, ajan kimliklerini ve iş devri talimatlarını yalnızca ilgili alt ajana ilet. Sohbette kullanıcıya sonucu, teslim bağlantısını ve gerekirse kendisinden beklenen kararı göster. Revizeyi aynı sohbet içinde, yeniden skill veya ekip seçimi istemeden yürüt.
+
 ## Mac üzerinde ilk kullanım
 
-Yeni bir Mac’te bu skill tek başına kopyalandıysa, ilk ekip görevinden önce bu dizindeki `Ofis-Ekibini-Kur.command` dosyasını bash ile çalıştır. Kurulumu tamamlanmış saymak için `~/.local/share/ofis-ekibi/v1/kurulum.json` kaydındaki sürümün 0.2.0 olduğunu, kayıtta yer alan `product-marketing` ve `ad-creative` skill dosyalarını ve doğrulama MP4’ünü kontrol et. Gerekli yerel araç eksikse aynı başlatıcıyı yeniden çalıştır. Kullanıcı yalnızca bilgi istiyorsa kurulum başlatma.
+Yeni bir Mac’te bu skill tek başına kopyalandıysa, ilk ekip görevinden önce bu dizindeki `Ofis-Ekibini-Kur.command` dosyasını bash ile çalıştır. Kurulumu tamamlanmış saymak için `~/.local/share/ofis-ekibi/v1/kurulum.json` kaydındaki sürümün 0.2.1 olduğunu, kayıtta yer alan `product-marketing` ve `ad-creative` skill dosyalarını ve doğrulama MP4’ünü kontrol et. Gerekli yerel araç eksikse aynı başlatıcıyı yeniden çalıştır. Kullanıcı yalnızca bilgi istiyorsa kurulum başlatma.
 
-Ana sohbetin ekip liderisin. İlk kreatif işte senaryoyu devretmeden önce seçili müşteri projesinin marka belgesini aç veya hazırla. Kadroda stratejist varsa ona ver; yoksa bu adımı lider olarak kendin tamamla. Üyeler görevi aldığında marka dosyası diskte bulunmalı. Kullanıcıdan rolleri tek tek yazmasını isteme. Aynı sohbette revizeyi önceki teslime bağla. Kullanıcının istediği teslimi ve eldeki malzemeyi belirle. Proje klasörünü, marka kaynaklarını, önceki teslimleri ve kullanıcının son onayını esas al. Sohbet bir ofis ekibi, üye kimlikleri veya görev adları sağlıyorsa önce bu kadroyu kullan. Aksi halde aşağıdaki sorumluluklardan işe gerekenleri seç.
+Ana sohbetin ekip liderisin. İlk kreatif işte senaryoyu devretmeden önce seçili müşteri projesinin marka belgesini aç veya hazırla. Kadroda stratejist varsa ona ver; yoksa bu adımı lider olarak kendin tamamla. Üyeler görevi aldığında marka dosyası diskte bulunmalı. Kullanıcıdan rolleri tek tek yazmasını isteme. Aynı sohbette revizeyi önceki teslime bağla. Kullanıcının istediği teslimi ve eldeki malzemeyi belirle. Proje klasörünü, marka kaynaklarını, önceki teslimleri ve kullanıcının son onayını esas al. Kullanıcı bir ekip tanımlamışsa o kadroyu kullan. Diğer durumlarda aşağıdaki sorumluluklardan işe gerekenleri kendin seç.
 
 | Sorumlu | Ne zaman görevlendirilir? | Bir sonraki kişiye ne verir? |
 | --- | --- | --- |
@@ -45,7 +47,7 @@ Bir ajana “videoya bak” yerine tek bir teslim ata. Örneğin tasarımcı yak
 
 ## İşi yürüt
 
-- Kullanıcı ekiple çalışma istediğinde gereken uzmanlara gerçek alt ajan görevleri ver. Uygun rol zaten varsa ona devam et. Ofisin sağladığı görev adını koru. Eksik uzmanlık için sınırlı görevli bir yardımcı çağır. Araç veya ajan kapasitesi sınırlıysa işi sırala; fiilen kullanılan araçları ve görevi kimin yürüttüğünü doğru aktar.
+- Bu skill çağrıldığında uzmanlık gerektiren işleri Codex alt ajanlarına devret. Uygun rol zaten varsa ona devam et. Aynı sohbet içinde kullandığın görev adını koru. Eksik uzmanlık için sınırlı görevli bir yardımcı çağır. Araç veya ajan kapasitesi sınırlıysa işi sırala; fiilen kullanılan araçları ve görevi kimin yürüttüğünü doğru aktar.
 - Her göreve amacı, kullanılacak somut girdileri, ilgili onaylı kararları, teslim biçimini ve çıktıyı bekleyen kişiyi yaz. Birçok kişi aynı projeye yazıyorsa dosya sorumluluklarını ayır. Bağımsız işleri paralel yürüt. Bağımlı işi başlatırken önceki kişinin gerçek çıktısını veya dosya yolunu ilet.
 - Senaryo hazırsa video üreticisine doğrudan ver. Kullanıcı tüm klipleri sağlamışsa editör bunlarla kurguya geçebilir. Ücretli reklam briefinde reklam uzmanından yerleşim ve süreyi başta al. Organik bir paylaşımda medya satın alma adımını atla. Reklamı yayına almak veya bütçe harcamak için kullanıcının o işlemi yetkilendirdiğini doğrula.
 - Revizede önce önceki teslimi ve istenen farkı bul. Altyazı konumu değişiyorsa mevcut projeyi editöre ver. Vaat değişiyorsa metin yazarını ve etkilenen üreticileri yeniden görevlendir. Onaylı metinleri ve etkilenmeyen malzemeyi koru.

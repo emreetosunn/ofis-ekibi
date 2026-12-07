@@ -176,7 +176,7 @@ def main():
         print("React ve Remotion ile hareketli MP4 kontrol ediliyor.", flush=True)
         info = render_test(runtime)
         names = install_skills(runtime, skills)
-        receipt = {"version": "0.2.0", "skills_dir": str(skills), "skills": names, "repos": REPOS, "render": str(runtime / "kurulum-testi.mp4"), "video": info}
+        receipt = {"version": "0.2.1", "skills_dir": str(skills), "skills": names, "repos": REPOS, "render": str(runtime / "kurulum-testi.mp4"), "video": info}
         draft = runtime / ".kurulum.json.tmp"
         draft.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n")
         draft.replace(runtime / "kurulum.json")

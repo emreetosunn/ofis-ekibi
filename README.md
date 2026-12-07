@@ -1,6 +1,6 @@
 # Ofis Ekibi
 
-Ofis Ekibi, Codex’te tek sohbetten kreatif üretim ve revizyon yönetmeye yarayan bir skill. Ana ajan brief’i okur, iş için gereken uzmanları seçer ve bir ajanın ürettiği dosyayı sonraki ajana devreder. Mevcut 3B ofisle birlikte veya doğrudan Codex sohbetinde kullanılabilir. Bu paketin teslim ettiği bileşen skill ve yerel video araçlarıdır.
+Ofis Ekibi, Codex’te tek sohbetten kreatif üretim ve revizyon yönetmeye yarayan bir skill. Ana ajan brief’i okur, iş için gereken uzmanları seçer ve bir ajanın ürettiği dosyayı sonraki ajana devreder. Projenin Codex sohbetinde ilk görevi `$ofis-ekibi` ile ver. Ekip gereken rolleri arka planda seçer. Revize için aynı sohbete yalnızca değiştirmek istediğin şeyi yaz.
 
 ## Mac’te kurulum
 
