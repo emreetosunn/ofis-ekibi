@@ -12,6 +12,8 @@ Ofis Ekibi, Codex’te tek sohbetten kreatif üretim ve revizyon yönetmeye yara
 
 > $ofis-ekibi Bu klasördeki ürün fotoğrafı, logo ve onaylı metinden 8 saniyelik dikey bir ürün tanıtımı hazırla. Logoyla kapat. MP4’ü ve düzenlenebilir sahneyi teslim et.
 
+Stratejist işe seçili müşteri klasöründeki `.agents/product-marketing.md` ile başlar. Dosya eksikse onaylı kaynaklardan bir taslak çıkarır. Marka bilgisi sonraki sohbetlerde aynı projeden okunur. Tek kampanyaya ait fikirler işin brief’inde kalır. Reklam metnini hazırlayan senarist `ad-creative` kullanarak marka dosyasını sahnelere ve ekran metnine dönüştürür. [Pazarlama modüllerinin kaynağı](https://github.com/coreyhaines31/marketingskills)
+
 İlk teslimden sonra aynı sohbette revize verebilirsin.
 
 > Son karede logoyu biraz büyüt. Süreyi, metni ve önceki hareketleri koru. Yeni sürümü ayrı kaydet.

@@ -34,9 +34,13 @@ def fetch(item, runtime):
         checkout = Path(tmp) / "repo"
         run("git", "init", "-q", checkout)
         run("git", "remote", "add", "origin", f"https://github.com/{upstream}.git", cwd=checkout)
-        if name == "hyperframes":
+        skill_dirs = {
+            "hyperframes": ["skills/hyperframes", "skills/hyperframes-cli"],
+            "marketingskills": ["skills/product-marketing", "skills/ad-creative"],
+        }
+        if name in skill_dirs:
             run("git", "sparse-checkout", "init", "--cone", cwd=checkout)
-            run("git", "sparse-checkout", "set", "skills/hyperframes", "skills/hyperframes-cli", cwd=checkout)
+            run("git", "sparse-checkout", "set", *skill_dirs[name], cwd=checkout)
         for attempt in range(3):
             try:
                 run("git", "fetch", "-q", "--depth=1", "--filter=blob:none", "origin", revision, cwd=checkout)
@@ -120,6 +124,8 @@ def install_skills(runtime, skills):
     targets = {"video-use": runtime / "video-use", "video-shotcraft": runtime / "video-shotcraft"}
     for name in ("hyperframes", "hyperframes-cli"):
         targets[name] = runtime / "hyperframes/skills" / name
+    for name in ("product-marketing", "ad-creative"):
+        targets[name] = runtime / "marketingskills/skills" / name
     for adapter in sorted((RES / "adapters").glob("*.md")):
         dest = runtime / "adapters" / adapter.stem
         dest.mkdir(parents=True, exist_ok=True)
@@ -170,7 +176,7 @@ def main():
         print("React ve Remotion ile hareketli MP4 kontrol ediliyor.", flush=True)
         info = render_test(runtime)
         names = install_skills(runtime, skills)
-        receipt = {"skills_dir": str(skills), "skills": names, "repos": REPOS, "render": str(runtime / "kurulum-testi.mp4"), "video": info}
+        receipt = {"version": "0.2.0", "skills_dir": str(skills), "skills": names, "repos": REPOS, "render": str(runtime / "kurulum-testi.mp4"), "video": info}
         draft = runtime / ".kurulum.json.tmp"
         draft.write_text(json.dumps(receipt, ensure_ascii=False, indent=2) + "\n")
         draft.replace(runtime / "kurulum.json")

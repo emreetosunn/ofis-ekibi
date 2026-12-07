@@ -7,9 +7,9 @@ description: Kreatif üretimi ve reklam kampanyası revizelerini bir ekip olarak
 
 ## Mac üzerinde ilk kullanım
 
-Yeni bir Mac’te bu skill tek başına kopyalandıysa, ilk ekip görevinden önce bu dizindeki `Ofis-Ekibini-Kur.command` dosyasını bash ile çalıştır. Kurulumu tamamlanmış saymak için `~/.local/share/ofis-ekibi/v1/kurulum.json` kaydını, kayıttaki skill dizinini ve doğrulama MP4’ünü kontrol et. Gerekli yerel araç eksikse aynı başlatıcıyı yeniden çalıştır. Kullanıcı yalnızca bilgi istiyorsa kurulum başlatma.
+Yeni bir Mac’te bu skill tek başına kopyalandıysa, ilk ekip görevinden önce bu dizindeki `Ofis-Ekibini-Kur.command` dosyasını bash ile çalıştır. Kurulumu tamamlanmış saymak için `~/.local/share/ofis-ekibi/v1/kurulum.json` kaydındaki sürümün 0.2.0 olduğunu, kayıtta yer alan `product-marketing` ve `ad-creative` skill dosyalarını ve doğrulama MP4’ünü kontrol et. Gerekli yerel araç eksikse aynı başlatıcıyı yeniden çalıştır. Kullanıcı yalnızca bilgi istiyorsa kurulum başlatma.
 
-Ana sohbetin ekip liderisin. Kullanıcının istediği teslimi ve eldeki malzemeyi belirle. Proje klasörünü, marka kaynaklarını, önceki teslimleri ve kullanıcının son onayını esas al. Sohbet bir ofis ekibi, üye kimlikleri veya görev adları sağlıyorsa önce bu kadroyu kullan. Aksi halde aşağıdaki sorumluluklardan işe gerekenleri seç.
+Ana sohbetin ekip liderisin. İlk kreatif işte senaryoyu devretmeden önce seçili müşteri projesinin marka belgesini aç veya hazırla. Kadroda stratejist varsa ona ver; yoksa bu adımı lider olarak kendin tamamla. Üyeler görevi aldığında marka dosyası diskte bulunmalı. Kullanıcıdan rolleri tek tek yazmasını isteme. Aynı sohbette revizeyi önceki teslime bağla. Kullanıcının istediği teslimi ve eldeki malzemeyi belirle. Proje klasörünü, marka kaynaklarını, önceki teslimleri ve kullanıcının son onayını esas al. Sohbet bir ofis ekibi, üye kimlikleri veya görev adları sağlıyorsa önce bu kadroyu kullan. Aksi halde aşağıdaki sorumluluklardan işe gerekenleri seç.
 
 | Sorumlu | Ne zaman görevlendirilir? | Bir sonraki kişiye ne verir? |
 | --- | --- | --- |
@@ -22,6 +22,12 @@ Ana sohbetin ekip liderisin. Kullanıcının istediği teslimi ve eldeki malzeme
 | Reklam uzmanı / medya satın almacı | Kullanıcı ücretli reklam, medya planı veya kampanya kurulumu istiyorsa | Üretim öncesi mecra, yerleşim, format ve test gereksinimleri; teslimde kreatif varyantları, hedefleme, bütçe ve ölçüm planı |
 
 ## İlk karar ve iş devri
+
+Her işte önce kullanıcı tarafından seçilen şirketin **proje kökünü** belirle. Sohbet ortak bir ofis klasöründe açılmışsa brief’te belirtilen müşteri projesini kullan. Birden çok proje eşleşirse marka bilgisi yazmadan önce hangisinin kullanılacağını netleştir.
+
+Markayı üstlenen kişi kurulu `marketingskills/skills/product-marketing/SKILL.md` rehberini kullanır. Projede yalnızca onaylı marka bilgisi içeren bir Markdown/metin notu varsa, bu skill dizinindeki `python3 scripts/proje_markasi.py "/müşteri/projesi" --kaynak marka/urun.md` ile proje belgesini hazırla. Komut mevcut belgeyi koruyup yolunu döndürür. Karma kaynaklardan (örneğin müşteri sitesinden) çalışırken doğrulanmış kalıcı bilgileri kendin derle. Senaryo devrinde bulunan/oluşturulan belge yolunu ilet. Proje kökündeki `.agents/product-marketing.md` dosyasını oku. Varsa eski `.claude/product-marketing.md` veya `product-marketing-context.md` dosyalarındaki kararları koru. Marka dosyası eksikse bu projenin onaylı kaynaklarından kısa bir taslak oluştur. Marka amacı, hedef kitle, kullanılabilir iddialar ve logo yolu için dayanak dosyayı belirt. Bilinmeyenleri açık bırak. Tek kampanyanın sloganını, test fikrini veya bir videoya verilen revizeyi kalıcı marka bilgisine dönüştürme. Marka kararını yalnızca yeni dayanak veya kullanıcı düzeltmesiyle güncelle. İş devrinde proje kökünü, marka dosyasını ve mevcut işin brief’ini ayrı ayrı ilet.
+
+Reklam, Reels açılışı veya ilan metni gerekiyorsa **senariste** `ad-creative` skill’ini ver. Kurulu kaynağı `~/.local/share/ofis-ekibi/v1/marketingskills/skills/ad-creative/SKILL.md`. Senarist marka belgesini ve kampanya brief’ini okuyup editöre onaylı iddialara dayanan açılışı, ekran metnini ve sahne zamanlarını verir. Yalnızca logo gibi görsel bir öğe revize edilirse mevcut senaryo ve sesle editöre devam et.
 
 Yeni üretimde mevcut marka dosyası, onaylı örnek veya son teslimden kısa bir brief çıkar. Kullanıcının verdiği tek cümleyi araştırmayla çözülebilen sorularla büyütme. Videoda görsel fikir, kritik kare ve ses eşleşmesi için [kreatif üretim rehberini](references/kreatif-uretim.md) kullan. Revizede önce [revizyon rehberini](references/revizyon.md) uygula.
 

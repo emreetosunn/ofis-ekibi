@@ -4,5 +4,6 @@
   "video-shotcraft": ["Vincentwei1021/video-shotcraft", "4f563b92a0faa6d401ed67249c369609cc304c60"],
   "OpenMontage": ["OpenMontageInc/OpenMontage", "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745"],
   "lemo-opuscar": ["lemomo-ai/lemo-opuscar", "439b98af08b04400f8fd8a8dd19cd773c0c96532"],
-  "claude-animation-skills": ["artemnovitckii/claude-animation-skills", "53f914f7c694b4d4db707e34ebf9af5b3fc18814"]
+  "claude-animation-skills": ["artemnovitckii/claude-animation-skills", "53f914f7c694b4d4db707e34ebf9af5b3fc18814"],
+  "marketingskills": ["coreyhaines31/marketingskills", "96798cf38736ecdba015a1d2b0521b0c8f8f41dd"]
 }
