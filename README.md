@@ -12,7 +12,7 @@ Ofis Ekibi, Codex’te tek sohbetten kreatif üretim ve revizyon yönetmeye yara
 
 > $ofis-ekibi Bu klasördeki ürün fotoğrafı, logo ve onaylı metinden 8 saniyelik dikey bir ürün tanıtımı hazırla. Logoyla kapat. MP4’ü ve düzenlenebilir sahneyi teslim et.
 
-Stratejist işe seçili müşteri klasöründeki `.agents/product-marketing.md` ile başlar. Dosya eksikse onaylı kaynaklardan bir taslak çıkarır. Marka bilgisi sonraki sohbetlerde aynı projeden okunur. Tek kampanyaya ait fikirler işin brief’inde kalır. Reklam metnini hazırlayan senarist `ad-creative` kullanarak marka dosyasını sahnelere ve ekran metnine dönüştürür. [Pazarlama modüllerinin kaynağı](https://github.com/coreyhaines31/marketingskills)
+Stratejist (bu rolü lider üstlendiyse ekip lideri) işe seçili müşteri klasöründeki `.agents/product-marketing.md` ile başlar. Dosya eksikse onaylı kaynaklardan bir taslak çıkarır. Marka bilgisi sonraki sohbetlerde aynı projeden okunur. Tek kampanyaya ait fikirler işin brief’inde kalır. Reklam metnini hazırlayan senarist `ad-creative` kullanarak marka dosyasını sahnelere ve ekran metnine dönüştürür. [Pazarlama modüllerinin kaynağı](https://github.com/coreyhaines31/marketingskills)
 
 İlk teslimden sonra aynı sohbette revize verebilirsin.
 
@@ -20,12 +20,33 @@ Stratejist işe seçili müşteri klasöründeki `.agents/product-marketing.md` 
 
 Ekip, ilk örnekte mevcut malzemeden bir sahne ve kurgu çıkarır. İkinci örnekte editör aynı sahne üzerinde değişiklik yapar. Skill, liderin eski ve yeni teslimin ilgili karelerini karşılaştırmasını ister. [Ekip rolleri ve iş devri](ofis-ekibi/SKILL.md)
 
+## Ekipler ve kullandıkları araçlar
+
+Görevi kendi cümlenle ver. Ekip lideri, istenen teslime göre Codex alt ajanlarını seçer. Örneğin şu işlerde farklı roller devreye girer.
+
+- **İki reklam başlığı** için stratejist marka dosyasını hazırlar, senarist başlıkları yazar. Marka dosyası hazırsa senarist doğrudan kullanır.
+- **Ücretli bir Reels reklamı** için reklam uzmanı yerleşimi ve süreyi belirler. Senarist açılışı yazar, sanat yönetmeni görsel dili seçer, video üreticisi sahneleri hazırlar ve editör filmi teslim eder.
+- **“Kapanıştaki logoyu büyüt”** dediğinde lider aynı sohbetten editöre döner. Editör önceki kaynak sahneyi açar, yeni MP4’ü ayrı kaydeder ve kapanışı ilk teslimle karşılaştırır.
+
+| Rol | Kullandığı skill, araç veya kaynak | Kime ne teslim eder? |
+| --- | --- | --- |
+| Ekip lideri | `ofis-ekibi`, Codex alt ajanları, çok aşamalı videolarda gerekirse `openmontage` | Uzmanlara brief ve kaynak dosyalarını verir. Son çıktıyı kontrol edip sohbette sana teslim eder. |
+| Araştırmacı | Proje dosyaları, onaylı marka malzemeleri ve ürün ya da pazar hakkında doğrulanabilir kaynaklar | Stratejiste kaynaklarıyla birlikte ürün iddialarını, hedef kitle bulgularını ve açık soruları verir. |
+| Stratejist / kreatif direktör | `product-marketing`, `.agents/product-marketing.md` | Senariste hedef kitleyi, ana vaadi, eylem çağrısını ve bunların dayandığı marka dosyasını verir. |
+| Senarist / metin yazarı | `ad-creative`, proje marka dosyası ve kampanya brief’i | Statik reklamda tasarımcıya başlık ve ilan metnini, videoda üretici ve editöre açılışı, ekran yazılarını ve sahne sürelerini verir. |
+| Tasarımcı / sanat yönetmeni | Onaylı logo ve görseller, arayüz tanıtımında `video-shotcraft`, belirli bir film stili için lisansı uygunsa `lemo-opuscar` | Üreticiye veya editöre seçilen görselleri, kadrajı ve yerleşimi verir. |
+| Video üreticisi | Hareketli yazı ve reklam sahnesinde `hyperframes` ve `hyperframes-cli`, ürün veya arayüz tanıtımında `video-shotcraft` ile React ve Remotion | Editöre sahne kliplerini ve sonradan düzenlenebilen kaynakları verir. |
+| Hareketli grafik uzmanı | `claude-animation-skills` | Rota, veri grafiği veya ürünün parçalarına ayrılışını gösteren animasyonu hazır klip olarak editöre verir. |
+| Kurgu editörü | Kesim ve altyazıda `video-use`, revizede ilk teslimin kaynak projesi, kare kontrolünde `video_kareleri.py` ve FFmpeg | Sesi, süreyi ve değişen kareleri kontrol eder. Lidere MP4’ü ve düzenlenebilir kaynağı verir. |
+| Reklam uzmanı / medya satın almacı | Kampanya brief’i, mecranın yerleşim ve ölçü gereksinimleri, varsa kampanya performans verileri | Üretimden önce ekibe format ve varyant ihtiyacını, teslimde sana hedefleme, bütçe ve ölçüm planını verir. |
+
 ## Kullanılan araçlar
 
 Kurucu aşağıdaki projeleri belirli Git sürümlerinden indirir. Her projenin kendi lisans ve kullanım koşulları geçerlidir. [Sabitlenmiş kaynak sürümleri](ofis-ekibi/resources/repos.json)
 
 | Araç | Ekip hangi iş için kullanır? |
 | --- | --- |
+| [product-marketing ve ad-creative](https://github.com/coreyhaines31/marketingskills) | Proje marka bilgisini kaydetmek ve bu bilgiyle reklam metni üretmek |
 | [video-use](https://github.com/browser-use/video-use) | Mevcut çekimleri kesmek ve altyazı işlemek |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | Marka malzemelerinden hareketli yazılar ve düzenlenebilir reklam sahneleri hazırlamak |
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | React ve Remotion ile ürün ve arayüz videoları üretmek |
