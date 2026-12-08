@@ -20,6 +20,8 @@ Stratejist (bu rolü lider üstlendiyse ekip lideri) işe seçili müşteri klas
 
 Ekip, ilk örnekte mevcut malzemeden bir sahne ve kurgu çıkarır. İkinci örnekte editör aynı sahne üzerinde değişiklik yapar. Skill, liderin eski ve yeni teslimin ilgili karelerini karşılaştırmasını ister. [Ekip rolleri ve iş devri](ofis-ekibi/SKILL.md)
 
+Görsel veya video brief’inde kullanım amacı belirsizse ekip organik paylaşım mı, ücretli reklam mı istediğini sorar. Reklamda önce hesap ve marka uygunluğu kontrol edilir, ardından kampanya hedefi ve CTA seçilir. [Reklam stratejisi](ofis-ekibi/references/reklam-stratejisi.md)
+
 ## Ekipler ve kullandıkları araçlar
 
 Görevi kendi cümlenle ver. Ekip lideri, istenen teslime göre Codex alt ajanlarını seçer. Örneğin şu işlerde farklı roller devreye girer.

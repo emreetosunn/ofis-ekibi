@@ -7,6 +7,15 @@ description: Kreatif üretimi ve reklam kampanyası revizelerini bir ekip olarak
 
 Kullanıcı bu skill’i doğrudan Codex sohbetinde çağırır. Kısa görevi olduğu gibi al. Rolleri, ajan kimliklerini ve iş devri talimatlarını yalnızca ilgili alt ajana ilet. Sohbette kullanıcıya sonucu, teslim bağlantısını ve gerekirse kendisinden beklenen kararı göster. Revizeyi aynı sohbet içinde, yeniden skill veya ekip seçimi istemeden yürüt.
 
+## Görsel veya video üretimine giriş
+
+Yeni bir görsel ya da video istendiğinde, tasarımı veya render işini devretmeden önce kullanım amacını belirle. Brief veya aynı işin sohbeti bunu açıkça söylüyorsa o seçimi kullan. Belirsizse ilk olarak **“Bu kreatif sosyal medya paylaşımı için mi, ücretli reklam için mi?”** diye sor ve yanıtı bekle. “Instagram”, “Reels” veya “kreatif” tek başına bu ayrımı yapmaz. Aynı işteki revize mevcut seçimi devralır. Organik içerik daha sonra reklama çevrilirse reklam adımlarını o anda uygula.
+
+Her iki kullanımda da yalnızca seçili markanın onaylı varlıklarını kullan. İmplant72, Noplamina veya Papatya dışındaki herhangi bir marka için Papatya logosu, adı, filigranı, markalı şablonu, görüntüsü, sesi ya da kapanışı kullanılamaz. Hem kaynakları hem son çıktıyı kontrol et.
+
+- **Organik sosyal medya:** Mevcut [kreatif üretim akışını](references/kreatif-uretim.md) uygula. Reklam hesabı ve set planı gerektirmez.
+- **Ücretli reklam:** Hesap seçimi, marka uygunluğu, kampanya, set ve CTA için önce [reklam stratejisini](references/reklam-stratejisi.md) uygula. Ardından aynı kreatif üretim akışıyla devam et. Reklam hesabı seçilmeden hesap için üretime geçme.
+
 ## Mac üzerinde ilk kullanım
 
 Yeni bir Mac’te bu skill tek başına kopyalandıysa, ilk ekip görevinden önce bu dizindeki `Ofis-Ekibini-Kur.command` dosyasını bash ile çalıştır. Kurulumu tamamlanmış saymak için `~/.local/share/ofis-ekibi/v1/kurulum.json` kaydındaki sürümün 0.2.1 olduğunu, kayıtta yer alan `product-marketing` ve `ad-creative` skill dosyalarını ve doğrulama MP4’ünü kontrol et. Gerekli yerel araç eksikse aynı başlatıcıyı yeniden çalıştır. Kullanıcı yalnızca bilgi istiyorsa kurulum başlatma.
