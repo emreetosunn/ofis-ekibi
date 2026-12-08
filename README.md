@@ -22,6 +22,8 @@ Ekip, ilk örnekte mevcut malzemeden bir sahne ve kurgu çıkarır. İkinci örn
 
 Görsel veya video brief’inde kullanım amacı belirsizse ekip organik paylaşım mı, ücretli reklam mı istediğini sorar. Reklamda önce hesap ve marka uygunluğu kontrol edilir, ardından kampanya hedefi ve CTA seçilir. [Reklam stratejisi](ofis-ekibi/references/reklam-stratejisi.md)
 
+Senarist her özgün reklamın ilk görüntüsünü, açılışını (hook) ve ürün faydasını kampanya planına yazar. Editör, kadraj ve CTA varyantlarını üretmeden önce her ana MP4’ü izler ve sesli filmi baştan sona dinler. Revizede ekip aynı kusuru diğer filmlerde de arar ve kampanya planındaki kararlarla teslim bağlantılarını günceller.
+
 ## Ekipler ve kullandıkları araçlar
 
 Görevi kendi cümlenle ver. Ekip lideri, istenen teslime göre Codex alt ajanlarını seçer. Örneğin şu işlerde farklı roller devreye girer.

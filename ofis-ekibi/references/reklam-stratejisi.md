@@ -8,6 +8,12 @@ Reklam uzmanı brief’te hedef markayı, seçilecek reklam hesabını ve kullan
 
 **Papatya dışındaki markalarda Papatya unsuru kullanılamaz.** Özellikle İmplant72 ve Noplamina için projedeki şablonu, çekimi, bindirmeyi, metni, sesi, iletişim bilgisini ve kapanışı incele. Papatya unsuru varsa malzemeyi o markanın onaylı varlığıyla değiştir. Hesabı değiştirmek bu çakışmayı çözmez. Devirde seçili marka, hesap ve kullanılacak varlıkları birlikte ilet. Logo, marka veya reklam hesabı değiştiğinde uygunluğu tekrar kontrol et.
 
+## Her reklamın açılışı ve ürün faydası
+
+Kampanya planında her özgün video ve statik görsel için üretime geçmeden bir satır doldur. Satırda kreatifin adı, izleyicinin göreceği ilk görüntü, okuyacağı veya duyacağı asıl açılış (hook), ürünün hedef kişiye sağladığı somut fayda ve bu faydayı destekleyen onaylı kaynak yer alsın. CTA’yı ayrı belirt. Aynı filmin yalnızca kadrajı veya kapanışı değişiyorsa ortak açılış ve faydayı o filmin satırına bağla.
+
+Örneğin onaylı bir taksit kampanyasında ilk karede ürünle birlikte ödeme kartı görünebilir. Açılış “12 ay taksit” ise fayda, ödemeyi aylara yayabilmektir. Taksit sayısını kullanmadan önce güncel marka kaynağını veya kullanıcının açık teyidini plana işle. Senarist ve tasarımcı aynı satırdan çalışır.
+
 ## Kampanya ve CTA
 
 Tam planda dört kampanya bulunur. Kullanıcı yalnızca bir kreatif istediğinde aynı stratejinin ilgili kampanyasını uygula. CTA’yı ve yönlendirme hedefini senaryo, ses, ekran yazısı, kapanış ve reklam metni boyunca eşleştir.

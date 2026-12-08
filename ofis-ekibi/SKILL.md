@@ -16,9 +16,11 @@ Her iki kullanımda da yalnızca seçili markanın onaylı varlıklarını kulla
 - **Organik sosyal medya:** Mevcut [kreatif üretim akışını](references/kreatif-uretim.md) uygula. Reklam hesabı ve set planı gerektirmez.
 - **Ücretli reklam:** Hesap seçimi, marka uygunluğu, kampanya, set ve CTA için önce [reklam stratejisini](references/reklam-stratejisi.md) uygula. Ardından aynı kreatif üretim akışıyla devam et. Reklam hesabı seçilmeden hesap için üretime geçme.
 
+Reklam üretiminde senarist her özgün kreatifin hook’unu, somut ürün faydasını ve bunu gösteren ilk görüntüyü üretimden önce kampanya planına yazar. Video editörü her özgün filmin ana MP4’ünü [izleme ve dinleme kontrolünden](references/kreatif-uretim.md) geçirdikten sonra kadraj ve CTA varyantlarını üretir. Revize gelince [revizyon rehberine](references/revizyon.md) göre kampanyanın diğer filmlerini de aynı kusur açısından kontrol et ve teslimle birlikte kampanya planını güncelle.
+
 ## Mac üzerinde ilk kullanım
 
-Yeni bir Mac’te bu skill tek başına kopyalandıysa, ilk ekip görevinden önce bu dizindeki `Ofis-Ekibini-Kur.command` dosyasını bash ile çalıştır. Kurulumu tamamlanmış saymak için `~/.local/share/ofis-ekibi/v1/kurulum.json` kaydındaki sürümün 0.2.1 olduğunu, kayıtta yer alan `product-marketing` ve `ad-creative` skill dosyalarını ve doğrulama MP4’ünü kontrol et. Gerekli yerel araç eksikse aynı başlatıcıyı yeniden çalıştır. Kullanıcı yalnızca bilgi istiyorsa kurulum başlatma.
+Yeni bir Mac’te bu skill tek başına kopyalandıysa, ilk ekip görevinden önce bu dizindeki `Ofis-Ekibini-Kur.command` dosyasını bash ile çalıştır. Kurulumu tamamlanmış saymak için `~/.local/share/ofis-ekibi/v1/kurulum.json` kaydındaki sürümün 0.3.0 olduğunu, kayıtta yer alan `product-marketing` ve `ad-creative` skill dosyalarını ve doğrulama MP4’ünü kontrol et. Gerekli yerel araç eksikse aynı başlatıcıyı yeniden çalıştır. Kullanıcı yalnızca bilgi istiyorsa kurulum başlatma.
 
 Ana sohbetin ekip liderisin. İlk kreatif işte senaryoyu devretmeden önce seçili müşteri projesinin marka belgesini aç veya hazırla. Kadroda stratejist varsa ona ver; yoksa bu adımı lider olarak kendin tamamla. Üyeler görevi aldığında marka dosyası diskte bulunmalı. Kullanıcıdan rolleri tek tek yazmasını isteme. Aynı sohbette revizeyi önceki teslime bağla. Kullanıcının istediği teslimi ve eldeki malzemeyi belirle. Proje klasörünü, marka kaynaklarını, önceki teslimleri ve kullanıcının son onayını esas al. Kullanıcı bir ekip tanımlamışsa o kadroyu kullan. Diğer durumlarda aşağıdaki sorumluluklardan işe gerekenleri kendin seç.
 
